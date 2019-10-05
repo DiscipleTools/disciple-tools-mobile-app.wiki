@@ -3,8 +3,8 @@
 | ONLINE | OFFLINE |
 | ------ | ------- |
 | 1. Auto [RefreshControl](https://facebook.github.io/react-native/docs/refreshcontrol.html) | 1. Auto RefreshControl |
-| 2. API Request: GET List | 2. API Request: GET List (Queued for later) |
-| 3. Render List from State | 3. Render List from State |
+| 2. API Request: GET List | 2. API Request: GET List (IGNORED) |
+| 3. Render List from State | 3. No state change, no re-render, List remains same |
 | 4. API Response: Update State | |
 | 5. Render List from State (UI event to signify update) | |
 
