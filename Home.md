@@ -23,7 +23,7 @@ Relevant for individuals, groups and movements.  Unlimited user accounts and con
 
 ## Quick and Mobile
 
-With “quick action” buttons to help you report on repetitive tasks with a single click and a website designed for mobiles. You will be able to record notes on your last interaction while on the go. And if you are without an internet connection, the D.T app - which works on iOS and Android platforms - will allow you to work offline, and the changes will sync once you are back online.
+With "quick action" buttons to help you report on repetitive tasks with a single click, and a mobile app (for both iOS and Android platforms) supporting Push Notifications and the capability to work offline (the changes will sync once you are back online), you will be able to record notes on your last interaction while on the go.
 
 ## Custom Views and Filtering
 
@@ -37,7 +37,7 @@ Translations for https://github.com/DiscipleTools/disciple-tools-mobile-app
 
 ## Open Source Development
 
-Disciple.Tools is an open source project created in WordPress creating space for contributors to bring new features to Disciple.Tools that benefit the community as a whole. https://github.com/DiscipleTools/
+Disciple.Tools is an open source project created in WordPress (D.T Web/API) and React Native (Mobile app) creating space for contributors to bring new features to Disciple.Tools that benefit the community as a whole. https://github.com/DiscipleTools/
 
 ## Powerful Integrations
 
