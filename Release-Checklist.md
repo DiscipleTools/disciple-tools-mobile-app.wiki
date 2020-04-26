@@ -11,14 +11,40 @@
 ### Release
 
 1. - [ ] Merge into `master` branch (and confirm CI/CD GitHub Action success)
-1. - [ ] [Expo builds](https://docs.expo.io/distribution/building-standalone-apps/) for Android & iOS 
+
+#### Android
+
+1. - [ ] [Expo build](https://docs.expo.io/distribution/building-standalone-apps/) for Android
     - `expo build:android --release-channel production`
+1. - [ ] Test Android APK/AAB via Android Studio device emulator:
+    - Launch Android Studio
+    - Import APK/AAB
+    - Run on simulator
+1. - [ ] Test Android APK/AAB on-device ("sideload"):
+    - Login to Expo.io from Android device
+    - Download "Build artifact": https://expo.io/dashboard/discipletools/builds/
+    - Manually install (ensure "Settings -> Security -> Unknown sources" is enabled)
+1. - [ ] Play Store instructions:
+    - Release Dashboard -> Manage Releases -> Create New Release
+    - Upload APK/AAB build binaries
+    - Specify Keywords, Release Notes, Screenshots (for each language) (copy from previous and modify)
+    - Submit
+
+#### iOS
+
+1. - [ ] [Expo build](https://docs.expo.io/distribution/building-standalone-apps/) for iOS
     - `expo build:ios --release-channel production`
-1. - [ ] [Play Store Admin Panel Instructions](#XX)
-    - Release Dashboard -> Manage Release -> ...
-1. - [ ] [App Store Management Panel Instructions](#XX)
-1. - [ ] Publish/upload build binaries, Keywords!, Release Notes, and Screenshots (for each language)
-1. - [ ] [GitHub Release Instructions](#XX)
+1. - [ ] App Store instructions:
+    - https://appstoreconnect.apple.com
+    - My Apps -> D.T -> (+) VERSION OF PLATFORM
+    - Specify Keywords, Release Notes, Screenshots (for each language)
+1. - [ ] Test iOS IPA via XCode device emulator:
+    - TODO: instructions... via Repo and Expo locally only?
+1. - [ ] Upload iOS IPA binary:
+    - From MacOS, launch `Transporter` App, and select IPA
+    - Wait for the Build to upload and then process on App Store Connect
+    - (+) Build on "Prepare for Submission" form to link newly processed build
+    - "Submit for Review"
 
 ### Post-Release
 
@@ -26,6 +52,7 @@
 1. - [ ] Bump version & versionCode (inside `app.json`)
 1. - [ ] [Update Expo](https://docs.expo.io/workflow/upgrading-expo-sdk-walkthrough/) `expo upgrade`
 1. - [ ] Update any packages `ncu -u` (instructions?)
+1. - [ ] Perform GitHub Release on `master` branch
 
 ### Refs
 
