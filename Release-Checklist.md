@@ -44,10 +44,14 @@
     - From MacOS, launch `Transporter` App, and select IPA
     - Wait for the Build to upload and then process on App Store Connect
     - (+) Build on "Prepare for Submission" form to link newly processed build
+    - (if prompted to answer Compliance questions) Prompt:
+        - "Export Compliance Information" - Answer 'Yes'
+        - "Export Encryption (bc of HTTP/S)" - Answer 'Yes'
+    - "Advertising Identifier":
+        - Answer 'Yes, my app uses an IDFA'
+        - Select/check 2nd and 3rd options, and check "I, understand"
+    - "Save"
     - "Submit for Review"
-    - Prompt: "Your app is using the Advertising Identifier (IDFA). You must either provide details about the IDFA usage or remove it from the app and submit your binary again."
-        - Answer 'Yes' to Export Encryption (bc of HTTP/S), and then answer 'No'
-        - Answer 'Yes' to IDFA (bc of Facebook/Expo), and then check 2nd and 3rd options, and check "I, understand"
     - "Waiting for Review"
 
 ### Post-Release
