@@ -14,13 +14,13 @@
 
 #### Android
 
-1. - [ ] [Expo build](https://docs.expo.io/distribution/building-standalone-apps/) for Android
-    - `expo build:android --release-channel production`
-1. - [ ] Test Android APK/AAB via Android Studio device emulator:
+1. - [ ] ~~[Expo build](https://docs.expo.io/distribution/building-standalone-apps/) for Android~~ (auto-triggered upon merge to `main` branch)
+    - ~~`expo build:android --type app-bundle --release-channel production --non-interactive`~~
+1. - [ ] (optional) Test Android APK/AAB via Android Studio device emulator:
     - Launch Android Studio
     - Import APK/AAB
     - Run on simulator
-1. - [ ] Test Android APK/AAB on-device ("sideload"):
+1. - [ ] (optional) Test Android APK/AAB on-device ("sideload"):
     - Login to Expo.io from Android device
     - Download "Build artifact": https://expo.io/dashboard/discipletools/builds/
     - Manually install (ensure "Settings -> Security -> Unknown sources" is enabled)
@@ -32,13 +32,13 @@
 
 #### iOS
 
-1. - [ ] [Expo build](https://docs.expo.io/distribution/building-standalone-apps/) for iOS
-    - `expo build:ios --release-channel production`
+1. - [ ] ~~[Expo build](https://docs.expo.io/distribution/building-standalone-apps/) for iOS~~ (auto-triggered upon merge to `main` branch)
+    - ~~`expo build:ios --release-channel production --non-interactive`~~
 1. - [ ] App Store instructions:
     - https://appstoreconnect.apple.com
     - My Apps -> D.T -> (+) VERSION OF PLATFORM
     - Specify Keywords, Release Notes, Screenshots (for each language)
-1. - [ ] Test iOS IPA via XCode device emulator:
+1. - [ ] (optional) Test iOS IPA via XCode device emulator:
     - TODO: instructions... via Repo and Expo locally only?
 1. - [ ] Upload iOS IPA binary:
     - From MacOS, launch `Transporter` App, and select IPA
