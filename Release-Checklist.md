@@ -55,7 +55,7 @@
 1. - [ ] Delete `release` branch (and switch back to `development` branch)
 1. - [ ] Bump version & versionCode (inside `app.json`)
 1. - [ ] [Update Expo](https://docs.expo.io/workflow/upgrading-expo-sdk-walkthrough/) `expo upgrade`
-1. - [ ] Update any packages `ncu -u` (instructions?)
+1. - [ ] ~~Update any packages `ncu -u` (instructions?)~~ (`expo upgrade` will update packages to support version of Expo, and this will often update to too recent of packages which are not compatible with Expo; yet sometimes it's necessary)
 1. - [ ] Perform GitHub Release on `master` branch
 
 ### Refs
